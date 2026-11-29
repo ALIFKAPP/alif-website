@@ -13,9 +13,11 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-html,body{overflow-x:clip}
+/* No clipping on any ancestor of the sticky phone (body, main, .story): Safari
+   would then move it on the main thread and it trembles while scrolling. */
+html{overflow-x:clip}
 body{background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.55;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
-main,section{overflow-x:clip}
+section:not(.story){overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
@@ -153,7 +155,7 @@ footer a:hover{color:var(--tx)}
   .story .wrap{grid-template-columns:1fr;gap:0}
   .sticky{order:-1;position:sticky;top:64px;height:calc(52svh - 4px);min-height:300px;z-index:2;background:linear-gradient(#0A0E2A 82%,rgba(10,14,42,0));padding-top:10px}
   .sticky .phone{--w:min(190px,calc((52svh - 56px) * .46))}
-  .sticky .glow{width:300px;height:300px}
+  .sticky .glow{width:240px;height:240px}
   .steps .step{min-height:46svh;max-width:none;text-align:center;align-items:center;justify-content:flex-start;padding-top:44px;transform:none}
   .step h3{font-size:clamp(30px,8vw,38px)}
   .step p{font-size:18px}
