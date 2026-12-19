@@ -80,8 +80,16 @@
       <ul>
         <li>ta progression de mémorisation (versets, sourates) ;</li>
         <li>tes favoris et marque-pages (versets, invocations, hadiths, noms d'Allah, articles du Journal) ;</li>
-        <li>tes réglages (thème, couleur d'accent, récitateur choisi, notifications).</li>
+        <li>tes réglages (thème, couleur d'accent, récitateur choisi, notifications) ;</li>
+        <li>ton cahier de dettes et ton suivi de la Zakat.</li>
       </ul>
+      <p>
+        Pour le cahier de dettes, tu peux choisir une personne ou un témoin parmi tes contacts : Alif ne reçoit
+        que la fiche que tu choisis, et tes contacts ne sont jamais envoyés. Face ID, si tu l'actives, est
+        vérifié par ton iPhone : Alif n'a accès à aucune donnée de ton visage. Si tu partages une dette, ses
+        détails (noms, montants, dates, témoins, note) sont contenus dans le lien que tu envoies toi-même par la
+        messagerie de ton choix ; ils ne sont pas transmis à notre site.
+      </p>
       <p>
         Ces informations ne transitent par aucun serveur d'Alif K et ne nous sont jamais accessibles.
         Désinstaller l'application les efface de ton téléphone ; seule la sauvegarde iCloud
@@ -176,12 +184,16 @@
     <div class="article-body">
       <p>Pour t'afficher certains contenus, Alif interroge directement, depuis ton téléphone, quelques services tiers de confiance :</p>
       <ul>
-        <li><code class="svc">api.alquran.cloud</code>, <code class="svc">cdn.islamic.network</code> et <code class="svc">everyayah.com</code> — texte et récitation audio du Coran ;</li>
-        <li><code class="svc">mp3quran.net</code> — récitations complètes des sourates dans la partie Écouter ;</li>
-        <li><code class="svc">cdn.jsdelivr.net</code> (projet fawazahmed0/hadith-api) — hadiths de Sahih al-Bukhari et Sahih Muslim ;</li>
-        <li>une feuille Google Sheets, via <code class="svc">opensheet.elk.sh</code> — publications du Journal ;</li>
-        <li><code class="svc">api.gold-api.com</code> et <code class="svc">api.frankfurter.dev</code> — cours de l'or et taux de change utilisés par le calculateur de Zakat ;</li>
-        <li><code class="svc">mawaqit.net</code> et une recherche Google, affichés dans l'application — horaires de prière, annonces de ta mosquée (janazas, conférences) et recherche de mosquées. Lors d'une recherche « Autour de moi », le nom de ta ville est transmis à Google comme texte de recherche.</li>
+        <li><code class="svc">api.quran.com</code>, <code class="svc">verses.quran.foundation</code>, <code class="svc">static-cdn.tarteel.ai</code> et <code class="svc">raw.githubusercontent.com</code> : pages, polices et données d'affichage du Coran ;</li>
+        <li><code class="svc">cdn.islamic.network</code>, <code class="svc">everyayah.com</code> et <code class="svc">mp3quran.net</code> : récitations audio ;</li>
+        <li><code class="svc">cdn.jsdelivr.net</code> (projet fawazahmed0/hadith-api) : recueils de hadiths ;</li>
+        <li>Google Sheets et Google Drive (<code class="svc">docs.google.com</code>, <code class="svc">drive.google.com</code>), ou une copie sur <code class="svc">alif-k.com</code> : publications du Journal et questions fréquentes ;</li>
+        <li><code class="svc">api.gold-api.com</code> et <code class="svc">api.frankfurter.dev</code> : cours de l'or et taux de change du calculateur de Zakat ;</li>
+        <li><code class="svc">mawaqit.net</code> et une recherche Google, dans l'application : horaires de prière, annonces de ta mosquée et recherche de mosquées. Lors d'une recherche « Autour de moi », le nom de ta ville est transmis à Google comme texte de recherche ;</li>
+        <li><code class="svc">nominatim.openstreetmap.org</code> : adresse d'une mosquée, à partir des coordonnées publiques de la mosquée (jamais les tiennes) ;</li>
+        <li><code class="svc">api.aladhan.com</code> : horaires de prière à La Mecque ;</li>
+        <li><code class="svc">youtube.com</code> : le direct de La Mecque, lorsque tu l'ouvres ; YouTube applique alors ses propres règles ;</li>
+        <li><code class="svc">itunes.apple.com</code> et <code class="svc">upload.wikimedia.org</code> : vérification de la dernière version disponible et image de calligraphie.</li>
       </ul>
       <p>
         Ces requêtes transmettent à ces services les informations techniques inhérentes à toute connexion
@@ -203,10 +215,10 @@
     <div class="article-body">
       <p>
         Alif mesure, de façon anonyme, quels écrans sont consultés et quels articles du Journal sont ouverts
-        ou aimés, afin d'améliorer l'application. Ces mesures sont envoyées à <strong>Google Analytics</strong>.
+        ou aimés, et quelles annonces de l'accueil sont touchées, afin d'améliorer l'application. Ces mesures sont envoyées à <strong>Google Analytics</strong>.
       </p>
       <ul>
-        <li><strong>Ce qui est envoyé :</strong> le nom de l'écran ou de l'article consulté, et quelques étapes de l'abonnement Premium (par exemple l'ouverture de la page Premium).</li>
+        <li><strong>Ce qui est envoyé :</strong> le nom de l'écran ou de l'article consulté, le titre d'une annonce touchée, et quelques étapes de l'abonnement Premium (par exemple l'ouverture de la page Premium).</li>
         <li><strong>Ce qui n'est jamais envoyé :</strong> ton nom, ton e-mail, ton identifiant publicitaire, tes versets, tes montants (Zakat, cahier de dettes) ni rien de ce que tu écris dans l'application.</li>
         <li><strong>Aucun identifiant n'est conservé :</strong> un code est créé à chaque lancement de l'application, gardé en mémoire seulement et supprimé quand tu fermes l'app. Il ne permet pas de te reconnaître d'une fois sur l'autre.</li>
         <li><strong>Localisation approximative :</strong> comme pour toute connexion internet, Google reçoit ton adresse IP et en déduit un pays et une ville approximatifs. Alif K ne reçoit que des totaux par pays et par ville, jamais ton adresse IP.</li>
@@ -222,6 +234,7 @@
     <div class="article-head"><span class="article-num">10</span><h2>Durée de conservation</h2></div>
     <div class="article-body">
       <ul>
+        <li><strong>Statistiques d'usage</strong> (art. 9) : conservées 14 mois par Google Analytics.</li>
         <li><strong>Données sur ton appareil</strong> (art. 2) : conservées tant que l'application est installée, effacées à la désinstallation.</li>
         <li><strong>Sauvegarde iCloud</strong> (art. 4) : conservée dans ton iCloud tant que tu ne la supprimes pas ; Alif K n'en détient aucune copie.</li>
         <li><strong>Statut d'abonnement</strong> (art. 5) : conservé tant que l'abonnement est actif, puis archivé le temps requis par nos obligations comptables et légales.</li>
@@ -243,7 +256,7 @@
     <div class="article-head"><span class="article-num">12</span><h2>Transferts hors Union européenne</h2></div>
     <div class="article-body">
       <p>
-        RevenueCat, Expo (art. 8) et Google Analytics (art. 9) peuvent traiter des données sur des serveurs situés hors de l'Union
+        RevenueCat, Expo (art. 8), Google Analytics (art. 9) et les autres services cités à l'article 8 peuvent traiter des données sur des serveurs situés hors de l'Union
         européenne, notamment aux États-Unis. Ces transferts sont encadrés par les clauses contractuelles types
         de la Commission européenne ou un mécanisme équivalent reconnu par le RGPD.
       </p>
@@ -277,7 +290,7 @@
     <div class="article-body">
       <p>
         Cette politique peut évoluer, notamment à mesure que de nouvelles fonctionnalités sont ajoutées à Alif.
-        Toute modification substantielle te sera signalée dans l'application. La date de dernière mise à jour
+        La date de dernière mise à jour
         figure en haut de cette page.
       </p>
     </div>
