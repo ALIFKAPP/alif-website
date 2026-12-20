@@ -27,7 +27,7 @@
   <div class="halo"><i class="a"></i><i class="b"></i></div>
   <div class="wrap legal legal-doc">
   <h1 class="doc-title">Politique de confidentialité</h1>
-  <p class="doc-meta">Dernière mise à jour : 19 décembre 2026 · Version 1.7</p>
+  <p class="doc-meta">Dernière mise à jour : 20 décembre 2026 · Version 1.8</p>
   <p class="doc-intro">
     Alif est une application d'accompagnement religieux — lecture et mémorisation du Coran, hadiths, invocations
     et pratique quotidienne — éditée par Alif K. Cette page explique, en langage clair, quelles données
@@ -109,8 +109,9 @@
         <li>calculer la direction de la Qibla, directement sur ton téléphone ;</li>
         <li>
           quand tu touches « Autour de moi » dans la recherche de mosquée, retrouver le nom de ta ville. Cette
-          conversion est faite par le service de géocodage d'Apple intégré à iOS ; seul le nom de la ville est
-          ensuite utilisé pour lancer la recherche des mosquées Mawaqit correspondantes.
+          conversion est faite par le service de géocodage de ton téléphone (celui d'Apple sur iPhone ; celui
+          d'Android, fourni par Google, sur Android) ; seul le nom de la ville est ensuite utilisé pour lancer
+          la recherche des mosquées correspondantes (art. 8).
         </li>
       </ul>
       <p>
@@ -184,17 +185,25 @@
     <div class="article-body">
       <p>Pour t'afficher certains contenus, Alif interroge directement, depuis ton téléphone, quelques services tiers de confiance :</p>
       <ul>
-        <li><code class="svc">api.quran.com</code>, <code class="svc">verses.quran.foundation</code>, <code class="svc">static-cdn.tarteel.ai</code> et <code class="svc">raw.githubusercontent.com</code> : pages, polices et données d'affichage du Coran ;</li>
+        <li><code class="svc">api.quran.com</code>, <code class="svc">verses.quran.foundation</code>, <code class="svc">static-cdn.tarteel.ai</code>, <code class="svc">cdn.quran.ws</code> et, en repli, <code class="svc">raw.githubusercontent.com</code> : pages, polices et données d'affichage du Coran ;</li>
         <li><code class="svc">cdn.islamic.network</code>, <code class="svc">everyayah.com</code> et <code class="svc">mp3quran.net</code> : récitations audio ;</li>
         <li><code class="svc">cdn.jsdelivr.net</code> (projet fawazahmed0/hadith-api) : recueils de hadiths ;</li>
         <li>Google Sheets et Google Drive (<code class="svc">docs.google.com</code>, <code class="svc">drive.google.com</code>), ou une copie sur <code class="svc">alif-k.com</code> : publications du Journal et questions fréquentes ;</li>
         <li><code class="svc">api.gold-api.com</code> et <code class="svc">api.frankfurter.dev</code> : cours de l'or et taux de change du calculateur de Zakat ;</li>
-        <li><code class="svc">mawaqit.net</code> et une recherche Google, dans l'application : horaires de prière, annonces de ta mosquée et recherche de mosquées. Lors d'une recherche « Autour de moi », le nom de ta ville est transmis à Google comme texte de recherche ;</li>
+        <li><code class="svc">mawaqit.net</code> : horaires de prière et annonces de ta mosquée ;</li>
+        <li>un moteur de recherche, pour retrouver ta mosquée : Google, et, sur Android, <code class="svc">search.brave.com</code> (Brave Search) ou <code class="svc">duckduckgo.com</code> (DuckDuckGo) si le précédent ne répond pas. La recherche se fait en arrière-plan dans l'application, sans compte. Le moteur reçoit le texte que tu as tapé (le nom de ta mosquée ou de ton quartier) ou, avec « Autour de moi », le nom de ta ville, ainsi que ton adresse IP, et applique ses propres règles ;</li>
         <li><code class="svc">nominatim.openstreetmap.org</code> : adresse d'une mosquée, à partir des coordonnées publiques de la mosquée (jamais les tiennes) ;</li>
         <li><code class="svc">api.aladhan.com</code> : horaires de prière à La Mecque ;</li>
         <li><code class="svc">youtube.com</code> : le direct de La Mecque, lorsque tu l'ouvres ; YouTube applique alors ses propres règles ;</li>
         <li><code class="svc">itunes.apple.com</code> : vérification de la dernière version disponible.</li>
       </ul>
+      <p>
+        <strong>Affiches des mosquées.</strong> Quand une mosquée publie une annonce sous forme d'image seulement,
+        Alif télécharge l'image depuis Mawaqit, puis en lit le texte directement sur ton téléphone, avec la
+        reconnaissance de texte qui fonctionne sur l'appareil (Apple Vision sur iPhone ; Google ML Kit sur
+        Android, dont le modèle est embarqué dans l'application). L'image n'est envoyée à aucun autre service ; le texte reconnu reste sur
+        ton téléphone.
+      </p>
       <p>
         Ces requêtes transmettent à ces services les informations techniques inhérentes à toute connexion
         internet (comme ton adresse IP), selon leurs propres conditions — mais Alif ne leur transmet aucune
